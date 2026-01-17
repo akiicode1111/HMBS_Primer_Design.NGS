@@ -1,0 +1,207 @@
+# Primer Design for HMBS (Homo sapiens)
+
+## Gene Information
+- Gene name: HMBS (Hydroxymethylbilane Synthase)
+- Organism: Homo sapiens
+- Reference transcript: NM_000190.4
+- Tool used: NCBI Primer-BLAST
+
+## Primer Design Parameters
+- Target melting temperature (Tm): ~60 °C
+- GC content range: 40–60%
+- PCR product size range: 80–200 bp
+- Specificity check: Human genome (taxid:9606)
+
+## Designed Primer Pair
+
+###Primer Pair 1
+
+###Forward Primer
+Sequence (5' → 3'): CTACTTTCCAAGCGGAGCCA
+Length: 20 bp
+Tm: 60.04 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): CCCTGTGGTGGACATAGCAA
+Length: 20 bp
+Tm: 59.67 °C
+GC content: 55%
+
+###PCR Product
+Expected amplicon size: 199 bp
+
+
+###Primer Pair 2
+
+###Forward Primer
+Sequence (5' → 3'): TTGCTATGTCCACCACAGGG
+Length: 20 bp
+Tm: 59.67 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): GTTTTCCCGCTTGCAGATGG
+Length: 20 bp
+Tm: 60.11 °C
+GC content: 55%
+
+###PCR Product
+Expected amplicon size: 194 bp
+
+
+###Primer Pair 3
+
+###Forward Primer
+Sequence (5' → 3'): TCGCATACAGACGGACAGTG
+Length: 20 bp
+Tm: 59.83 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): GTCCCCTGTGGTGGACATAG
+Length: 20 bp
+Tm: 59.46 °C
+GC content: 60%
+
+###PCR Product
+Expected amplicon size: 91 bp
+
+
+###Primer Pair 4
+
+###Forward Primer
+Sequence (5' → 3'): AATGCATGTATGCTGTGGGC
+Length: 20 bp
+Tm: 59.25 °C
+GC content: 50%
+
+###Reverse Primer
+Sequence (5' → 3'): GAAGCAGAGTCTCGGGATCG
+Length: 20 bp
+Tm: 59.97 °C
+GC content: 60%
+
+###PCR Product
+Expected amplicon size: 108 bp
+
+
+###Primer Pair 5
+
+###Forward Primer
+Sequence (5' → 3'): ATTGCTATGTCCACCACAGGG
+Length: 21 bp
+Tm: 60.06 °C
+GC content: 52.38%
+
+###Reverse Primer
+Sequence (5' → 3'): GGTTTTCCCGCTTGCAGATG
+Length: 20 bp
+Tm: 60.11 °C
+GC content: 55%
+
+###PCR Product
+Expected amplicon size: 196 bp
+
+
+###Primer Pair 6
+
+###Forward Primer
+Sequence (5' → 3'): AGCAGGAGTTTCAGTGCCATC
+Length: 20 bp
+Tm: 60.04 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): CCTGGCCCACAGCATACAT
+Length: 19 bp
+Tm: 59.77 °C
+GC content: 57.89%
+
+###PCR Product
+Expected amplicon size: 114 bp
+
+
+###Primer Pair 7
+
+###Forward Primer
+Sequence (5' → 3'): ATGAGAGTGATTCCGCTGGG
+Length: 20 bp
+Tm: 60.18 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): TCCCCTGTGGTGGACATAGC
+Length: 20 bp
+Tm: 61.27 °C
+GC content: 60%
+
+###PCR Product
+Expected amplicon size: 131 bp
+
+
+###Primer Pair 8
+
+###Forward Primer
+Sequence (5' → 3'): GCTATGTCCACCACAGGGGA
+Length: 20 bp
+Tm: 61.27 °C
+GC content: 60%
+
+###Reverse Primer
+Sequence (5' → 3'): TCATGAGGGTTTTCCCGCTT
+Length: 20 bp
+Tm: 59.60 °C
+GC content: 50%
+
+###PCR Product
+Expected amplicon size: 200 bp
+
+
+###Primer Pair 9
+
+###Forward Primer
+Sequence (5' → 3'): CAGCCTACTTTCCAAGCGGA
+Length: 20 bp
+Tm: 60.04 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): TGATTTCAAACTGCAGGCCA
+Length: 20 bp
+Tm: 58.30 °C
+GC content: 45%
+
+###PCR Product
+Expected amplicon size: 183 bp
+
+
+###Primer Pair 10
+
+###Forward Primer
+Sequence (5' → 3'): CTTGCTCGCATACAGACGGA
+Length: 20 bp
+Tm: 60.18 °C
+GC content: 55%
+
+###Reverse Primer
+Sequence (5' → 3'): CCCCTGTGGTGGACATAGCA
+Length: 20 bp
+Tm: 61.56 °C
+GC content: 60%
+
+###PCR Product
+Expected amplicon size: 94 bp
+
+
+## Specificity Analysis
+Primer specificity was analyzed using NCBI Primer-BLAST against the human genome.
+The primers specifically amplify the HMBS gene. Amplification of multiple HMBS
+transcript variants was observed, which is expected for this gene.
+No off-target amplification to unrelated human genes was detected.
+
+
+## Conclusion
+The designed primer pair meets all required criteria for melting temperature,
+GC content, primer length, product size, and specificity. These primers are
+suitable for PCR amplification and downstream NGS-related applications.
